@@ -4,294 +4,391 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Forward Place</title>
+<meta name="description" content="習慣を整えるアプリの企画・開発・運営を行う Forward Place のサイトです。スマホとの付き合い方を変えるアプリ「Anti-Dopa」を公開中。">
 <link rel="alternate" hreflang="ja" href="/">
 <link rel="alternate" hreflang="en" href="/index-en.html">
-<meta name="description" content="習慣を整えるアプリの企画・開発・運営を行う Forward Place のサイトです。スマホとの付き合い方を変えるアプリ「Anti-Dopa」を公開中。">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@300;400&family=IBM+Plex+Sans+Condensed:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@300;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#111214; --card:#17181B; --card2:#1E2024; --line:#2A2620; --text:#F2F0EA; --text-sub:#B9B5AC; --text-body:#D6D2C9; --text-muted:#8E8A82; --gold:#D9B45A; --gold-hover:#F0CF7A; }
-  * { box-sizing:border-box; }
-  html { scroll-snap-type:y proximity; scroll-behavior:smooth; }
-  body { margin:0; background:var(--bg); color:var(--text); font-family:'Noto Sans JP',"Hiragino Sans","Yu Gothic",Meiryo,sans-serif; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
-  a { color:var(--gold); text-decoration:none; }
-  a:hover { color:var(--gold-hover); }
-  a:focus-visible, button:focus-visible, input:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
-  .mono { font-family:'JetBrains Mono',ui-monospace,Consolas,monospace; }
+body{margin:0;background:#fff}
+a{color:#1D201F}a:hover{color:#000}
+a:focus-visible,button:focus-visible,input:focus-visible,.a-shots:focus-visible{outline:2px solid #1D201F;outline-offset:3px}
+.a-root{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;color:#1D201F;background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.a-root *{box-sizing:border-box}
+html[lang="en"] .a-root{font-family:Inter,"Noto Sans JP",system-ui,sans-serif}
+.a-wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.a-hd{background:#fff;border-bottom:1px solid #E1E8E3}
+.a-hd-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:84px}
+.a-logo img{height:44px;width:auto;display:block}
+.a-nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:500}
+.a-nav a{text-decoration:none;color:#1D201F}
+.a-lang{font-family:Inter,sans-serif;border:1px solid #B9C6BD;border-radius:999px;padding:6px 14px;white-space:nowrap}
+.a-kicker{font-family:Inter,sans-serif;font-size:13px;font-weight:600;letter-spacing:.2em;color:#4D5650;margin:0 0 18px}
+.a-mk{background:linear-gradient(transparent 60%,#8AEDBA 60%);padding:0 .06em}
+.a-sec{padding:120px 0}
+.a-soft{background:#EEF3EF}
+.a-h2{font-size:clamp(28px,2.8vw,40px);font-weight:800;margin:0;line-height:1.35}
+.a-btns{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:28px}
+.a-btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:6px 26px;border-radius:14px;background:#1D201F;color:#fff !important;text-decoration:none;font-weight:700;font-size:15px}
+.a-btn:hover{background:#000}
+.a-more{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:15px;text-decoration:none;min-height:44px}
+.a-small{font-size:13px;color:#4D5650}
+.a-ph{background:#0E0F0F;border-radius:46px;padding:11px;box-shadow:0 24px 60px rgba(29,32,31,.18)}
+.a-ph img{display:block;width:100%;height:auto;aspect-ratio:1/2;object-fit:cover;object-position:top;border-radius:36px}
+.a-ft{border-top:1px solid #D5DED7}
+.a-ft-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;min-height:96px;padding-top:24px;padding-bottom:24px;font-size:13px;color:#4D5650}
+.a-ft-mark{width:36px;height:36px;display:block}
+.a-ft nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.a-ft nav a{color:#1D201F}
+/* top */
+.a-hero{background:#EEF3EF;text-align:center;padding-top:72px;overflow:hidden}
+.a-h1{margin:0;font-weight:900;line-height:1.25;letter-spacing:.01em}
+.a-h1>span{display:block}
+.a-h1-1{font-size:clamp(32px,4.4vw,64px);font-weight:700}
+.a-h1-2{font-size:clamp(46px,6.2vw,90px)}
+html[lang="en"] .a-h1{letter-spacing:-.02em;line-height:1.15}
+html[lang="en"] .a-h1-1{font-size:clamp(26px,4vw,58px)}
+html[lang="en"] .a-h1-2{font-size:clamp(32px,5.4vw,80px);font-weight:800}
+.a-lead{font-size:clamp(15px,1.3vw,19px);color:#3E4641;margin:24px 0 0;text-wrap:balance}
+.a-hero-phones{display:flex;justify-content:center;align-items:flex-start;gap:56px;height:470px;margin-top:64px;overflow:hidden}
+.a-hp{margin:0;width:270px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.a-hp2{margin-top:44px}
+.a-tag{display:flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:7px 16px 7px 8px;font-family:Inter,sans-serif;font-weight:700;font-size:15px;box-shadow:0 6px 18px rgba(29,32,31,.08)}
+.a-tag img{width:28px;height:28px;border-radius:8px;display:block}
+.a-hp .a-ph{width:100%}
+.a-apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(460px,100%),1fr));gap:32px;margin-top:48px}
+.a-app{background:#F2F6F3;border-radius:32px;overflow:hidden;display:flex;flex-direction:column}
+.a-app-txt{padding:44px 44px 0}
+.a-app-hd{display:flex;align-items:center;gap:18px}
+.a-ico{width:72px;height:72px;border-radius:18px;display:block}
+.a-app h3{font-family:Inter,"Noto Sans JP",sans-serif;font-size:32px;font-weight:800;margin:0;line-height:1.2;letter-spacing:-.01em}
+.a-st{margin:4px 0 0;font-size:13px;font-weight:500;color:#2F6B4C}
+.a-desc{font-size:16px;line-height:1.95;margin:24px 0 0}
+.a-price{font-size:13px;color:#4D5650;margin:16px 0 0;line-height:1.8}
+.a-app-shot{margin-top:auto;padding-top:44px;height:360px;display:flex;justify-content:center;overflow:hidden}
+.a-app-shot .a-ph{width:250px;height:max-content}
+.a-next{margin:32px 0 0;border:1.5px dashed #B9C6BD;border-radius:24px;padding:26px;text-align:center;color:#4D5650;font-weight:500}
+.a-tool{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:64px;align-items:center}
+.a-q{font-size:18px;font-weight:500;margin:32px 0 0}
+.a-q b{font-family:Inter,sans-serif;font-size:22px}
+.a-big{margin:4px 0 0;font-family:Inter,sans-serif;font-weight:800;font-size:clamp(72px,8vw,120px);line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.a-big small{font-family:"Noto Sans JP",Inter,sans-serif;font-size:24px;font-weight:700;margin-left:8px;letter-spacing:0}
+.a-range{display:block;margin-top:24px}
+.a-range input{width:100%;max-width:420px;accent-color:#1D201F;height:28px}
+.a-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.a-note{font-size:14px;color:#4D5650;margin:16px 0 28px;max-width:440px}
+.a-dots{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:clamp(5px,.7vw,9px);background:#fff;border-radius:28px;padding:clamp(20px,3vw,40px)}
+.a-dots i{display:block;aspect-ratio:1/1;border-radius:50%;background:#D5DED7}
+.a-dots i.on{background:#1D201F}
+.a-about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:40px}
+.a-dl{margin:0;display:flex;flex-direction:column}
+.a-dl div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid #D5DED7}
+.a-dl div:first-child{border-top:1px solid #D5DED7}
+.a-dl dt{font-size:14px;color:#4D5650}
+.a-dl dd{margin:0;font-size:16px;font-weight:500;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;min-width:0;overflow-wrap:anywhere}
+.a-copy{font:inherit;font-size:13px;border:1px solid #B9C6BD;background:#fff;border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer;color:#1D201F}
+/* app pages */
+.a-ahero{background:#EEF3EF;padding:88px 0 96px;overflow:hidden}
+.a-ahero-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:48px;align-items:center}
+.a-id{display:flex;align-items:center;gap:20px}
+.a-aico{width:84px;height:84px;border-radius:20px;display:block}
+.a-ah1{font-family:Inter,"Noto Sans JP",sans-serif;font-size:clamp(44px,5vw,72px);font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0}
+.a-ast{margin:8px 0 0;font-size:14px;font-weight:500;color:#2F6B4C}
+.a-catch{font-size:clamp(26px,2.6vw,38px);font-weight:800;line-height:1.45;margin:40px 0 0}
+.a-adesc{font-size:17px;line-height:1.95;margin:20px 0 0;max-width:520px}
+.a-visual{position:relative;display:flex;justify-content:center}
+.a-visual .a-ph{width:320px;border-radius:48px;padding:12px}
+.a-visual .a-ph img{border-radius:37px}
+.a-chip{margin:0;position:absolute;top:250px;left:calc(50% - 270px);background:#fff;border-radius:16px;padding:12px 18px;font-size:15px;font-weight:700;box-shadow:0 10px 30px rgba(29,32,31,.12)}
+.a-feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(460px,100%),1fr));gap:56px;align-items:center}
+.a-list{list-style:none;margin:40px 0 0;padding:0;display:flex;flex-direction:column}
+.a-list li{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:22px 0;border-top:1px solid #D5DED7;font-size:16px;line-height:1.85}
+.a-list li:last-child{border-bottom:1px solid #D5DED7}
+.a-n{font-family:Inter,sans-serif;font-weight:700;font-size:14px;width:36px;height:36px;border-radius:50%;background:#8AEDBA;display:flex;align-items:center;justify-content:center;margin-top:-2px}
+.a-pair{position:relative;height:620px}
+.a-pair .a-ph{position:absolute;width:270px}
+.a-pair .p1{left:6%;top:0}
+.a-pair .p2{right:6%;top:70px}
+.a-try{margin-top:96px;background:#121212;color:#fff;border-radius:32px;padding:56px 40px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;min-height:300px}
+.a-try p,.a-try .msg{margin:0;font-size:15px;color:#C8D0CA;line-height:1.8}
+.a-try .msg{color:#fff;font-size:17px;font-weight:500}
+.a-try-btn{font:inherit;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;border-radius:999px;background:#8AEDBA;color:#121212;font-weight:800;font-size:16px;border:0;cursor:pointer}
+.a-try-btn.ghost{background:transparent;color:#C8D0CA;box-shadow:inset 0 0 0 1px #4A4F4C;font-weight:700}
+.a-try .row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.ring{position:relative;width:132px;height:132px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:6}
+.ring .tr{stroke:#2A2E2C}
+.ring .pg{stroke:#8AEDBA;stroke-linecap:round;stroke-dasharray:327;stroke-dashoffset:0}
+.ring .n{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Inter,sans-serif;font-weight:300;font-size:44px;color:#fff}
+.a-shots{display:flex;gap:24px;overflow-x:auto;padding:40px 40px 24px;margin:0 auto;max-width:1280px;scroll-snap-type:x mandatory}
+.a-shots img{flex:0 0 260px;width:260px;height:auto;aspect-ratio:9/16;border-radius:22px;display:block;scroll-snap-align:start;box-shadow:0 12px 30px rgba(29,32,31,.10)}
+.a-hint{font-size:13px;color:#4D5650;margin:8px 0 0}
+.a-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:24px;margin-top:40px}
+.a-plan{border:1px solid #D5DED7;border-radius:28px;padding:36px}
+.a-plan.pro{background:#F2F6F3;border-color:#F2F6F3}
+.a-plan h3{margin:0;font-size:18px;font-weight:700}
+.a-pp{margin:12px 0 0;font-size:30px;font-weight:800;line-height:1.3}
+.a-pp small{display:block;font-size:14px;font-weight:500;color:#4D5650;margin-top:2px}
+.a-plan ul{margin:20px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.a-plan li{display:flex;gap:10px;align-items:flex-start}
+.a-plan li svg{flex:0 0 18px;margin-top:5px}
+.a-plan p.t{margin:16px 0 0;font-size:15px;line-height:1.9}
+.a-terms{font-size:14px;color:#4D5650;line-height:1.9;margin:28px 0 0;max-width:820px}
+@media (max-width:760px){
+.a-wrap{padding:0 20px}
+.a-hd-in{height:68px}
+.a-logo img{height:36px}
+.a-nav{gap:16px;font-size:13px}
+.a-nav-opt{display:none}
+.a-sec{padding:80px 0}
+.a-hero{padding-top:48px}
+.a-hero-phones{gap:16px;height:330px;margin-top:40px}
+.a-hp{width:158px;gap:12px}
+.a-hp2{margin-top:32px}
+.a-tag{font-size:12px;padding:5px 12px 5px 6px}
+.a-tag img{width:22px;height:22px;border-radius:6px}
+.a-ph{border-radius:30px;padding:7px}
+.a-ph img{border-radius:24px}
+.a-apps{margin-top:32px;gap:20px}
+.a-app{border-radius:26px}
+.a-app-txt{padding:30px 24px 0}
+.a-ico{width:56px;height:56px;border-radius:14px}
+.a-app h3{font-size:26px}
+.a-app-shot{height:280px;padding-top:32px}
+.a-app-shot .a-ph{width:200px}
+.a-tool{gap:36px}
+.a-dots{border-radius:20px}
+.a-dl div{grid-template-columns:84px 1fr}
+.a-ahero{padding:48px 0 64px}
+.a-aico{width:64px;height:64px;border-radius:16px}
+.a-catch{margin-top:28px}
+.a-visual .a-ph{width:230px;border-radius:36px;padding:9px}
+.a-visual .a-ph img{border-radius:28px}
+.a-chip{top:180px;left:0;font-size:13px;padding:10px 14px}
+.a-pair{height:440px}
+.a-pair .a-ph{width:180px;border-radius:32px;padding:8px}
+.a-pair .a-ph img{border-radius:25px}
+.a-pair .p1{left:0}
+.a-pair .p2{right:0;top:50px}
+.a-try{margin-top:64px;padding:40px 24px;border-radius:26px}
+.a-shots{padding:32px 20px 20px;gap:14px}
+.a-shots img{flex-basis:200px;width:200px;border-radius:18px}
+.a-plan{padding:28px 24px;border-radius:24px}
+}
 
-  header.top { position:fixed; top:0; left:0; right:0; z-index:5; display:flex; justify-content:space-between; align-items:center; padding:16px 20px; background:linear-gradient(180deg, rgba(17,18,20,.95), rgba(17,18,20,0)); }
-  /* ロゴ M6-b：角の開いた枠から、金の矢印が右上へ出る。文字はフォントが読めなくても崩れないよう、文字で組む。 */
-  .logo { display:flex; align-items:center; gap:10px; color:var(--text); font-family:'IBM Plex Sans Condensed','DIN Condensed','Arial Narrow',sans-serif; font-size:17px; line-height:1.1; letter-spacing:.14em; }
-  .logo:hover { color:var(--text); }
-  .logo svg { width:32px; height:32px; flex:none; }
-  header.top nav { display:flex; gap:16px; font-size:13px; }
-  header.top nav a { color:var(--text-sub); padding:12px 0; }
-  header.top nav a:hover { color:var(--gold); }
+.k-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:56px;align-items:center}
+.k-wrap.top{align-items:start}
+.k-ctrls{margin-top:36px;display:flex;flex-direction:column;gap:22px;max-width:460px}
+.k-row label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px;font-weight:700}
+.k-row output{font-family:Inter,"Noto Sans JP",sans-serif;font-size:22px;font-weight:800;white-space:nowrap}
+.k-row output small{font-family:"Noto Sans JP",Inter,sans-serif;font-size:14px;font-weight:700;margin-left:3px}
+.k-row input{width:100%;accent-color:#1D201F;height:30px;margin-top:4px}
+.k-life{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:14px;font-weight:700}
+.k-life select{font:inherit;font-size:15px;min-height:44px;border-radius:12px;border:1px solid #B9C6BD;background:#fff;padding:0 12px;color:#1D201F}
+.k-note{font-size:13px;color:#4D5650;margin:0}
+.k-card{background:#fff;border-radius:32px;padding:36px 36px 40px;display:flex;flex-direction:column;align-items:center}
+.k-clock{position:relative;width:100%;max-width:420px}
+.k-clock svg{display:block;width:100%;height:auto;overflow:visible}
+.k-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
+.k-center p{margin:0}
+.k-c1{font-size:14px;font-weight:700;color:#4D5650}
+.k-c2{font-family:Inter,sans-serif;font-weight:800;font-size:clamp(44px,5vw,68px);line-height:1.05;letter-spacing:-.02em;white-space:nowrap}
+.k-c2 small{font-family:"Noto Sans JP",Inter,sans-serif;font-size:18px;font-weight:700;margin:0 6px;letter-spacing:0}
+.k-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:13px;color:#4D5650}
+.k-legend span{display:inline-flex;align-items:center;gap:8px}
+.k-legend i{width:14px;height:14px;border-radius:4px;display:block}
+.k-res{width:100%;margin-top:28px;padding-top:24px;border-top:1px solid #D5DED7;text-align:center}
+.k-res p{margin:0;font-size:17px;font-weight:700;line-height:1.9}
+.k-res b{font-family:Inter,"Noto Sans JP",sans-serif;font-size:24px}
+.k-res .k-sub{margin-top:6px;font-size:13px;font-weight:500;color:#4D5650}
+.k-after{margin-top:28px}
+.g-card{background:#fff;border-radius:32px;padding:40px}
+.g-lead{margin:0;font-size:18px;font-weight:700;line-height:1.7}
+.g-lead b{font-family:Inter,"Noto Sans JP",sans-serif;font-size:22px}
+.g-big{margin:6px 0 0;font-family:Inter,sans-serif;font-weight:800;font-size:clamp(56px,7vw,104px);line-height:1.05;letter-spacing:-.03em}
+.g-big small{font-family:"Noto Sans JP",Inter,sans-serif;font-size:22px;font-weight:700;letter-spacing:0;margin-left:6px}
+.g-big .pre{font-family:"Noto Sans JP",Inter,sans-serif;font-size:24px;font-weight:700;margin-right:6px;letter-spacing:0}
+.g-bars{margin-top:32px;display:flex;flex-direction:column;gap:18px}
+.g-bar p{margin:0 0 8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;font-size:13px;font-weight:700}
+.g-bar p span:last-child{color:#4D5650;font-weight:500}
+.g-track{display:flex;height:40px;border-radius:10px;overflow:hidden;background:#EEF3EF}
+.g-track i{display:block;height:100%}
+.g-phone{background:#1D201F}
+.g-back{background:#8AEDBA;background-image:repeating-linear-gradient(135deg,transparent 0 6px,rgba(29,32,31,.12) 6px 8px)}
+.g-axis{font-size:12px;color:#4D5650;margin-top:6px}
+.g-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}
+.g-stat{background:#F2F6F3;border-radius:18px;padding:16px}
+.g-stat p{margin:0}
+.g-stat p:first-child{font-size:12px;color:#4D5650;font-weight:700}
+.g-stat p:nth-child(2){font-family:Inter,"Noto Sans JP",sans-serif;font-size:22px;font-weight:800;line-height:1.3;margin-top:4px}
+.g-stat p:nth-child(3){font-size:12px;color:#4D5650}
+.g-cta{margin-top:28px;padding-top:24px;border-top:1px solid #D5DED7;display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start}
+.g-cta img{width:56px;height:56px;border-radius:14px;display:block}
+.g-cta p{margin:0;font-size:14px;line-height:1.85}
+.g-cta p b{font-size:16px}
+@media (max-width:760px){
+.k-wrap{gap:36px}
+.k-card{padding:24px 16px 28px;border-radius:26px}
+.k-res p{font-size:15px}
+.k-res b{font-size:20px}
+.g-card{padding:26px 20px;border-radius:26px}
+.g-stats{grid-template-columns:1fr}
+.g-stat{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:12px 16px}
+.g-stat p:nth-child(2){font-size:18px;margin:0}
+.g-cta{grid-template-columns:44px 1fr}
+.g-cta img{width:44px;height:44px;border-radius:11px}
+}
 
-  /* 右はしの進み具合：金の矢印が、読み進めた分だけ下りていく */
-  .rail { position:fixed; right:10px; top:84px; bottom:28px; width:20px; z-index:4; pointer-events:none; }
-  .rail::before { content:""; position:absolute; left:9px; top:0; bottom:0; width:2px; background:#26282C; border-radius:1px; }
-  .rail .fill { position:absolute; left:9px; top:0; width:2px; height:calc(var(--p,0) * 100%); background:var(--gold); border-radius:1px; }
-  .rail svg { position:absolute; left:0; top:calc(var(--p,0) * 100% - 10px); width:20px; height:20px; fill:var(--gold); transform:rotate(135deg); }
-  .count { position:fixed; left:12px; bottom:10px; z-index:4; background:rgba(17,18,20,.92); border-radius:10px; padding:5px 8px; font-family:'JetBrains Mono',ui-monospace,Consolas,monospace; font-size:11px; letter-spacing:2px; color:var(--text-muted); pointer-events:none; }
-  .count b { color:var(--gold); font-weight:400; }
-
-  .scr { position:relative; min-height:100vh; min-height:100svh; scroll-snap-align:start; display:flex; flex-direction:column; justify-content:center; padding:88px 44px 64px 24px; max-width:880px; margin:0 auto; }
-  #s1 { overflow:hidden; }
-  .kicker { font-family:'JetBrains Mono',ui-monospace,Consolas,monospace; font-size:11px; letter-spacing:3px; color:var(--gold); margin-bottom:18px; }
-  .bgmark { position:absolute; right:-18%; bottom:-6%; width:min(92vw,560px); opacity:.09; transform:translate(calc(var(--s,0) * -40px), calc(var(--s,0) * 60px)); pointer-events:none; }
-  .bgmark .ar { transform:translate(calc(var(--s,0) * 10px), calc(var(--s,0) * -10px)); }
-  h1 { margin:0 0 22px; font-weight:900; font-size:clamp(34px, 10.5vw, 96px); line-height:1.12; letter-spacing:.01em; }
-  html[lang="en"] h1 { font-size:clamp(30px, 8.6vw, 80px); letter-spacing:0; }
-  h1 .hl { color:var(--gold); display:inline-block; }
-  .lead { margin:0; font-size:16px; line-height:1.9; color:var(--text-sub); max-width:26em; }
-  .down { margin-top:36px; font-size:13px; color:var(--text-muted); display:flex; align-items:center; gap:10px; }
-  .down i { width:1px; height:36px; background:var(--gold); display:block; flex:none; transform-origin:top; animation:drop 2s ease-in-out infinite; }
-  @keyframes drop { 0% { transform:scaleY(0); } 50% { transform:scaleY(1); } 100% { transform:scaleY(1); opacity:0; } }
-
-  .num { font-family:'JetBrains Mono',ui-monospace,Consolas,monospace; font-weight:300; font-size:13px; color:var(--text-muted); letter-spacing:2px; margin-bottom:10px; }
-  h2 { margin:0 0 6px; font-weight:900; font-size:clamp(36px, 10vw, 64px); line-height:1.15; }
-  .head { display:flex; align-items:center; gap:14px; margin-bottom:6px; }
-  .head img { width:48px; height:48px; border-radius:12px; background:#000; flex:none; }
-  .head h2 { margin:0; }
-  .status { font-size:12px; color:var(--gold); margin-bottom:10px; }
-  .cta { display:inline-flex; justify-content:center; align-items:center; text-align:center; min-height:48px; padding:6px 22px; border-radius:26px; background:var(--gold); color:var(--bg); font-weight:700; }
-  .cta:hover { background:var(--gold-hover); color:var(--bg); }
-
-  /* アプリを横に並べる。スマホでは次のカードが少し見えて、横にスワイプできる。アプリが増えたら .app を足す。 */
-  .apps { display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 -44px 0 -24px; padding:4px 44px 4px 24px; scroll-padding:0 24px; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
-  .apps::-webkit-scrollbar { display:none; }
-  .app { flex:0 0 88%; scroll-snap-align:start; background:var(--card); border-radius:20px; padding:20px; display:flex; flex-direction:column; }
-  .app h2 { font-size:clamp(26px, 7.4vw, 34px); }
-  .app p.t { font-size:14px; line-height:1.8; margin:0 0 14px; color:var(--text-body); }
-  .app .plan { font-size:13px; line-height:1.7; color:var(--text-sub); margin:0 0 14px; }
-  .app .plan b { color:var(--text); }
-  .acts { display:flex; flex-wrap:wrap; align-items:center; gap:4px 14px; }
-  .acts .more { font-size:14px; padding:12px 0; }
-  .soon { flex:0 0 60%; scroll-snap-align:start; display:flex; align-items:center; justify-content:center; padding:24px; border-radius:20px; color:var(--text-muted); font-size:14px; text-align:center; box-shadow:inset 0 0 0 1px var(--line); }
-  .pager { display:flex; align-items:center; gap:6px; margin-top:14px; font-size:12px; color:var(--text-muted); }
-  .pager i { width:6px; height:6px; border-radius:3px; background:#3A3B3F; transition:width .3s, background .3s; }
-  .pager i.on { width:18px; background:var(--gold); }
-  .pager span { margin-left:8px; }
-
-  /* カードの中の体験：Anti-Dopa の待機画面と、IRONOTE のグラフ */
-  .try { background:var(--card2); border-radius:16px; padding:20px; text-align:center; min-height:212px; width:100%; margin-bottom:16px; flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; }
-  .try .cap { font-size:12px; color:var(--text-muted); line-height:1.6; }
-  .btn { font:inherit; font-size:14px; font-weight:700; color:var(--bg); background:var(--gold); border:0; border-radius:22px; min-height:44px; padding:6px 22px; cursor:pointer; }
-  .btn.ghost { background:transparent; color:var(--text-sub); box-shadow:inset 0 0 0 1px #3A3B3F; }
-  .ring { position:relative; width:120px; height:120px; }
-  .ring svg { width:100%; height:100%; transform:rotate(-90deg); }
-  .ring circle { fill:none; stroke-width:6; }
-  .ring .tr { stroke:#2E3034; }
-  .ring .pg { stroke:var(--gold); stroke-linecap:round; stroke-dasharray:327; stroke-dashoffset:0; }
-  .ring .n { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:'JetBrains Mono',ui-monospace,Consolas,monospace; font-weight:300; font-size:40px; }
-  .breath { animation:breath 4s ease-in-out infinite; }
-  @keyframes breath { 50% { transform:scale(1.08); } }
-  .msg { font-size:15px; color:var(--text); line-height:1.7; }
-  .chart { width:100%; }
-  .bars { display:flex; align-items:flex-end; gap:8px; height:110px; width:100%; }
-  .bars div { flex:1; background:#3A3B3F; border-radius:4px 4px 0 0; height:var(--h); transform:scaleY(0); transform-origin:bottom; transition:transform .9s cubic-bezier(.2,.8,.2,1); transition-delay:var(--b); }
-  .bars div:last-child { background:var(--gold); }
-  .go .bars div { transform:scaleY(1); }
-  .kg { margin-top:10px; font-size:13px; color:var(--text-sub); }
-  .kg b { font-family:'JetBrains Mono',ui-monospace,Consolas,monospace; font-weight:300; font-size:28px; color:var(--text); }
-
-  /* 計算：大きな数字と、1年365日の点 */
-  .q { font-size:17px; font-weight:700; margin:0 0 8px; }
-  .giant { font-family:'JetBrains Mono',ui-monospace,Consolas,monospace; font-weight:300; font-size:clamp(64px, 21vw, 150px); line-height:1; color:var(--gold); font-variant-numeric:tabular-nums; }
-  .giant small { font-family:'Noto Sans JP',sans-serif; font-weight:700; font-size:18px; color:var(--text); margin-left:8px; }
-  #mini { width:100%; max-width:520px; height:130px; display:block; margin:16px 0 4px; }
-  input[type=range] { width:100%; max-width:520px; accent-color:var(--gold); height:36px; margin:6px 0; display:block; }
-  .sub { font-size:13px; color:var(--text-sub); line-height:1.8; margin:0 0 18px; max-width:38em; }
-
-  .about dl { margin:14px 0 0; display:grid; grid-template-columns:minmax(64px, auto) 1fr; column-gap:16px; row-gap:14px; font-size:14px; line-height:1.7; }
-  .about dt { color:var(--text-muted); }
-  .about dd { margin:0; min-width:0; }
-  .contact-line { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; overflow-wrap:anywhere; }
-  .contact-line a { text-decoration:underline; text-underline-offset:3px; }
-  .copy-btn { font:inherit; font-size:12px; color:var(--text-sub); background:#1E2024; border:0; border-radius:12px; padding:6px 14px; cursor:pointer; }
-  .copy-btn:hover { color:var(--gold); }
-  footer { font-size:12px; color:var(--text-muted); margin-top:32px; }
-
-  /* 動き：その画面に入ったときに、ずれた位置から入ってくる。JavaScript が動かないときは、最初から全部見える。 */
-  .js .fx { opacity:0; transition:opacity .9s ease, transform 1s cubic-bezier(.2,.8,.2,1); transition-delay:var(--d,0s); }
-  .js .fx.l { transform:translateX(-36px); }
-  .js .fx.r { transform:translateX(60px) rotate(3deg); }
-  .js .fx.u { transform:translateY(40px); }
-  .js .on .fx { opacity:1; transform:none; }
-  html:not(.js) .bars div { transform:none; }
-  html:not(.js) .rail, html:not(.js) .count, html:not(.js) .try.needs-js { display:none; }
-  @media (min-width:760px) { .apps { margin:0; padding:4px 0; overflow:visible; } .app { flex:1 1 0; padding:26px; } .soon { flex:0 0 150px; } .pager { display:none; } .scr { padding-left:40px; } }
-  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; scroll-snap-type:none; } .js .fx { transition:none; opacity:1; transform:none !important; } .down i, .breath { animation:none; } .bars div { transition:none; transform:none; } .bgmark, .bgmark .ar { transform:none; } }
+.t-more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:48px;align-items:start}
+.t-ref{background:#fff;border-radius:24px;padding:24px;margin-top:20px;font-size:15px;line-height:1.9}
+.t-ref p{margin:0 0 8px}
+.t-ref p:last-child{margin:0;overflow-wrap:anywhere}
+.t-faq{margin:20px 0 0}
+.t-faq dt{font-weight:700;margin-top:18px}
+.t-faq dt:first-child{margin-top:0}
+.t-faq dd{margin:4px 0 0;font-size:15px;line-height:1.9;color:#3E4641}
 </style>
 </head>
 <body>
-<header class="top">
-  <a class="logo" href="/" aria-label="Forward Place"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#F2F0EA" d="M6 15H22V20H11V37H28V26H33V42H6Z"/><path fill="#D9B45A" d="M16 28.5L30 14.5H24V8H40V24H33.5V18L19.5 32Z"/></svg><span aria-hidden="true">FORWARD<br>PLACE</span></a>
-  <nav><a href="#contact">お問い合わせ</a><a href="/index-en.html" lang="en" hreflang="en">English</a></nav>
-</header>
-<div class="rail" id="rail" aria-hidden="true"><div class="fill"></div><svg viewBox="0 0 48 48"><path d="M16 28.5L30 14.5H24V8H40V24H33.5V18L19.5 32Z"/></svg></div>
-<div class="count" aria-hidden="true"><b id="cur">01</b> / 04</div>
-
+<div class="a-root">
+<header class="a-hd"><div class="a-wrap a-hd-in"><a class="a-logo" href="/"><img src="fp-logo-wide.png" alt="Forward Place" width="176" height="88"></a><nav class="a-nav" aria-label="サイト内"><a class="a-nav-opt" href="#apps">アプリ</a><a class="a-nav-opt" href="#tool">スマホ時間 計算</a><a href="#contact">お問い合わせ</a><a class="a-lang" href="/index-en.html" lang="en" hreflang="en">English</a></nav></div></header>
 <main>
-  <section class="scr" id="s1">
-    <svg class="bgmark" viewBox="0 0 48 48" aria-hidden="true"><path fill="#F2F0EA" d="M6 15H22V20H11V37H28V26H33V42H6Z"/><path class="ar" fill="#D9B45A" d="M16 28.5L30 14.5H24V8H40V24H33.5V18L19.5 32Z"/></svg>
-    <div class="kicker fx u">APPS FOR BETTER HABITS</div>
-    <h1><span class="fx l" style="display:block">習慣を変えて、</span><span class="fx l" style="display:block;--d:.15s">人生を<span class="hl">前へ</span>。</span></h1>
-    <p class="lead fx u" style="--d:.4s">毎日の生活を良くするためのアプリを作っています。</p>
-    <div class="down fx u" style="--d:.7s" aria-hidden="true"><i></i>下へ進んでください</div>
-  </section>
-
-  <section class="scr" id="s2">
-    <div class="num fx l">01 ・ PRODUCT</div>
-    <div class="apps" id="apps">
-      <article class="app fx r" style="--d:.1s">
-        <div class="head"><img src="icon-anti-dopa.png" alt="" width="48" height="48"><h2>Anti-Dopa</h2></div>
-        <div class="status">公開中 ・ Android</div>
-        <p class="t">開きかけたアプリの前で、ひと呼吸おけます。待ち時間をはさんで、無意識のスマホ利用を自分で止められます。</p>
-        <div class="try needs-js" id="try" aria-live="polite">
-          <div class="cap">ここで体験できます</div>
-          <button class="btn" type="button" id="open">SNS を開いてみる</button>
-        </div>
-        <p class="plan"><b>基本無料</b>（アプリ内購入あり）<br>プレミアムプラン：月額480円／年額2,880円（税込）</p>
-        <div class="acts"><a class="cta" href="https://play.google.com/store/apps/details?id=com.forwardplace.antidopa">Google Play で入手</a><a class="more" href="/anti-dopa.html">くわしく見る</a></div>
-      </article>
-      <article class="app fx r" style="--d:.25s">
-        <div class="head"><img src="icon-ironote.png" alt="" width="48" height="48"><h2>IRONOTE</h2></div>
-        <div class="status">公開中 ・ Android</div>
-        <p class="t">筋トレの重さと回数を、ノートのように1日1枚のシートに書けます。前のセットや前回の値が、最初から入っています。</p>
-        <div class="try" id="iron">
-          <div class="cap">種目ごとの伸びが、グラフで見えます（見本の数字です）</div>
-          <div class="chart">
-            <div class="bars" aria-hidden="true"><div style="--h:44%;--b:0s"></div><div style="--h:50%;--b:.08s"></div><div style="--h:58%;--b:.16s"></div><div style="--h:63%;--b:.24s"></div><div style="--h:74%;--b:.32s"></div><div style="--h:82%;--b:.4s"></div><div style="--h:100%;--b:.48s"></div></div>
-            <div class="kg">ベンチプレス <b id="kg">82.5</b> kg</div>
-          </div>
-        </div>
-        <p class="plan"><b>無料</b>（アプリ内購入と広告はありません）</p>
-        <div class="acts"><a class="cta" href="https://play.google.com/store/apps/details?id=com.forwardplace.ironote">Google Play で入手</a><a class="more" href="/ironote.html">くわしく見る</a></div>
-      </article>
-      <div class="soon fx r" style="--d:.4s">新しいアプリを開発中です。</div>
-    </div>
-    <div class="pager fx u" style="--d:.4s" id="pager" aria-hidden="true"><i class="on"></i><i></i><i></i><span>横にスワイプできます</span></div>
-  </section>
-
-  <section class="scr" id="s3">
-    <div class="num fx l">02 ・ TOOL ・ スマホ時間 計算</div>
-    <p class="q fx l" style="--d:.08s">1日 <span class="mono" id="hrs" style="color:var(--gold)">3.0</span> 時間のスマホは、1年で</p>
-    <div class="giant fx u" style="--d:.16s"><span id="year">45.6</span><small>日分</small></div>
-    <canvas class="fx u" style="--d:.24s" id="mini" aria-hidden="true"></canvas>
-    <input class="fx u" style="--d:.28s" type="range" id="h" min="0.5" max="10" step="0.5" value="3" aria-label="1日のスマホ時間">
-    <p class="sub fx u" style="--d:.32s">点1つが1日で、365個あります。金の点が、1年のうちスマホに使う日数です。つまみを動かすと変わります。</p>
-    <div class="fx u" style="--d:.36s"><a class="cta" href="/smartphone-time.html">くわしく計算する</a></div>
-  </section>
-
-  <section class="scr about" id="contact">
-    <div class="num fx l">03 ・ ABOUT</div>
-    <h2 class="fx l" style="--d:.08s">Forward Place</h2>
-    <dl class="fx u" style="--d:.2s">
-      <dt>運営</dt><dd>Forward Place</dd>
-      <dt>事業内容</dt><dd>スマートフォン向けアプリの企画・開発・運営</dd>
-      <dt>連絡先</dt>
-      <dd class="contact-line">
-        <a id="email-text" href="mailto:forwardplace.support@gmail.com">forwardplace.support@gmail.com</a>
-        <button class="copy-btn" type="button" onclick="copyEmail(this)" aria-live="polite">コピー</button>
-      </dd>
-    </dl>
-    <footer class="fx u" style="--d:.3s">© Forward Place</footer>
-  </section>
+<section class="a-hero"><div class="a-wrap">
+<p class="a-kicker">APPS FOR BETTER HABITS</p>
+<h1 class="a-h1"><span class="a-h1-1">習慣を変えて、</span><span class="a-h1-2">人生を<span class="a-mk">前へ</span>。</span></h1>
+<p class="a-lead">毎日の生活を良くするためのアプリを作っています。</p>
+<div class="a-hero-phones">
+<figure class="a-hp"><figcaption class="a-tag"><img src="icon-anti-dopa-512.png" alt="" width="28" height="28">Anti-Dopa</figcaption><div class="a-ph "><img src="anti-dopa-screen-wait-ja.webp" alt="Anti-Dopa の待機画面" width="600" height="1200" loading="lazy"></div></figure>
+<figure class="a-hp a-hp2"><figcaption class="a-tag"><img src="icon-ironote-512.png" alt="" width="28" height="28">IRONOTE</figcaption><div class="a-ph "><img src="ironote-screen-sheet-ja.webp" alt="IRONOTE の記録シート" width="600" height="1200" loading="lazy"></div></figure>
+</div></div></section>
+<section class="a-sec" id="apps"><div class="a-wrap">
+<p class="a-kicker">APPS</p>
+<h2 class="a-h2">アプリ</h2>
+<div class="a-apps"><article class="a-app"><div class="a-app-txt">
+<div class="a-app-hd"><img class="a-ico" src="icon-anti-dopa-512.png" alt="" width="72" height="72"><div><h3>Anti-Dopa</h3><p class="a-st">公開中 ・ Android</p></div></div>
+<p class="a-desc">開きかけたアプリの前で、ひと呼吸おけます。待ち時間をはさんで、無意識のスマホ利用を自分で止められます。</p>
+<p class="a-price">基本無料（アプリ内購入あり）<br>プレミアムプラン：月額480円／年額2,880円（税込）</p>
+<div class="a-btns"><a class="a-btn" href="https://play.google.com/store/apps/details?id=com.forwardplace.antidopa">Google Play で入手</a><a class="a-more" href="/anti-dopa.html">くわしく見る<svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</div><div class="a-app-shot"><div class="a-ph "><img src="anti-dopa-screen-home-ja.webp" alt="Anti-Dopa のホーム画面" width="600" height="1200" loading="lazy"></div></div></article><article class="a-app"><div class="a-app-txt">
+<div class="a-app-hd"><img class="a-ico" src="icon-ironote-512.png" alt="" width="72" height="72"><div><h3>IRONOTE</h3><p class="a-st">公開中 ・ Android</p></div></div>
+<p class="a-desc">筋トレの重さと回数を、ノートのように1日1枚のシートに書けます。前のセットや前回の値が、最初から入っています。</p>
+<p class="a-price">無料（アプリ内購入と広告はありません）</p>
+<div class="a-btns"><a class="a-btn" href="https://play.google.com/store/apps/details?id=com.forwardplace.ironote">Google Play で入手</a><a class="a-more" href="/ironote.html">くわしく見る<svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</div><div class="a-app-shot"><div class="a-ph "><img src="ironote-screen-progress-ja.webp" alt="IRONOTE の伸びのグラフ" width="600" height="1200" loading="lazy"></div></div></article></div>
+<p class="a-next">新しいアプリを開発中です。</p>
+</div></section>
+<section class="a-sec a-soft" id="tool">
+<div class="a-wrap k-wrap" data-calc="day">
+<div>
+<p class="a-kicker">TOOL</p>
+<h2 class="a-h2">人生を1日にたとえると、<br>いまは<span class="a-mk">何時</span>？</h2>
+<div class="k-ctrls"><div class="k-row"><label for="k-age">年齢<output><span data-k="age"></span><small>歳</small></output></label><input id="k-age" type="range" min="10" max="79" step="1" value="30"></div><div class="k-row"><label for="k-h">1日のスマホ時間<output><span data-k="hTxt"></span><small>時間</small></output></label><input id="k-h" type="range" min="0.5" max="12" step="0.5" value="3"></div><div class="k-life"><label for="k-life">何歳までとして計算するか</label><select id="k-life"><option value="70">70歳</option><option value="80" selected>80歳</option><option value="90">90歳</option><option value="100">100歳</option></select></div><p class="k-note"><span data-k="life"></span>歳までを24時間として計算しています。</p></div>
+<div class="k-after"><a class="a-btn" href="/smartphone-time.html">くわしく計算する</a></div>
+</div>
+<div class="k-card">
+<div class="k-clock">
+<svg viewBox="-48 -48 496 496" role="img" aria-label="人生を24時間の時計にした図">
+<circle cx="200" cy="200" r="160" fill="none" stroke="#8AEDBA" stroke-width="44"/>
+<circle data-k-el="phone" cx="200" cy="200" r="160" fill="none" stroke="#1D201F" stroke-width="44" transform="rotate(-90 200 200)"/>
+<circle data-k-el="past" cx="200" cy="200" r="160" fill="none" stroke="#D5DED7" stroke-width="44" transform="rotate(-90 200 200)"/>
+<line data-k-el="hand" stroke="#1D201F" stroke-width="4" stroke-linecap="round"/>
+<circle data-k-el="dot" r="7" fill="#1D201F"/>
+<text data-k-el="nowLabel" text-anchor="middle" font-size="13" font-weight="700" fill="#1D201F">いま</text>
+<text x="200" y="-20" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#1D201F">0:00</text><text x="200" y="-4" text-anchor="middle" font-size="12" fill="#4D5650">0歳</text><text x="404" y="196" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#1D201F">6:00</text><text x="404" y="213" text-anchor="start" font-size="12" fill="#4D5650"><tspan data-k="q1"></tspan>歳</text><text x="200" y="420" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#1D201F">12:00</text><text x="200" y="437" text-anchor="middle" font-size="12" fill="#4D5650"><tspan data-k="q2"></tspan>歳</text><text x="-4" y="196" text-anchor="end" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#1D201F">18:00</text><text x="-4" y="213" text-anchor="end" font-size="12" fill="#4D5650"><tspan data-k="q3"></tspan>歳</text>
+</svg>
+<div class="k-center"><p class="k-c1">いまは</p><p class="k-c2" data-k="clock"></p></div>
+</div>
+<div class="k-legend" aria-hidden="true"><span><i style="background:#D5DED7"></i>過ぎた時間</span><span><i style="background:#8AEDBA"></i>これからの時間</span><span><i style="background:#1D201F"></i>スマホの時間</span></div>
+<div class="k-res" aria-live="polite"><p>スマホの時間を除くと、あなたの1日は<br><b class="a-mk" data-k="end"></b> で終わります</p><p class="k-sub">残りの<span data-k="rest"></span>のうち、<span data-k="phone"></span>がスマホの時間です。<span data-k="life"></span>歳までの実際の時間にすると、約<span data-k="years"></span>年です。</p></div>
+</div>
+</div>
+</section>
+<section class="a-sec" id="contact"><div class="a-wrap a-about">
+<div><p class="a-kicker">ABOUT</p><h2 class="a-h2">Forward Place</h2></div>
+<dl class="a-dl">
+<div><dt>運営</dt><dd>Forward Place</dd></div><div><dt>事業内容</dt><dd>スマートフォン向けアプリの企画・開発・運営</dd></div>
+<div><dt>連絡先</dt><dd><a id="email-text" href="mailto:forwardplace.support@gmail.com">forwardplace.support@gmail.com</a><button class="a-copy" type="button" id="copy" aria-live="polite">コピー</button></dd></div>
+</dl>
+</div></section>
 </main>
+<footer class="a-ft"><div class="a-wrap a-ft-in"><img class="a-ft-mark" src="fp-logo-mark.png" alt="" width="36" height="36"><span>© Forward Place</span></div></footer>
+</div>
 <script>
-  document.documentElement.classList.add('js');
-  const T = {"copy": "コピー", "copied": "コピーしました", "breathe": "ひと呼吸おきましょう。", "ask": "それでも、開きますか？", "no": "やめておく", "yes": "開く", "stopped": "1回、止められました。この積み重ねが、時間を取り戻します。", "opened": "開くこともできます。止めるのではなく、選べるようにするアプリです。", "again": "もう一度"};
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const $ = id => document.getElementById(id);
-  const scrs = [...document.querySelectorAll('.scr')], rail = $('rail'), cur = $('cur');
-
-  function copyEmail(button) {
-    const done = () => { button.textContent = T.copied; setTimeout(() => { button.textContent = T.copy; }, 2000); };
-    if (navigator.clipboard) navigator.clipboard.writeText($('email-text').textContent).then(done, () => {});
+(function () {
+  var L = {"lang": "ja", "am": "午前", "pm": "午後", "h": "時間", "m": "分"}, ja = L.lang === 'ja';
+  function q(root, sel) { return root.querySelector(sel); }
+  function setAll(root, attr, key, val) { root.querySelectorAll('[' + attr + '="' + key + '"]').forEach(function (e) { e.textContent = val; }); }
+  function comma(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function hm(min) { return { H: Math.floor(min / 60), M: min % 60 }; }
+  function dur(t) {
+    if (ja) return (t.H > 0 ? t.H + '時間' : '') + (t.M < 10 && t.H > 0 ? '0' : '') + t.M + '分';
+    return (t.H > 0 ? t.H + ' h ' : '') + (t.M < 10 && t.H > 0 ? '0' : '') + t.M + ' min';
   }
-
-  // 画面に入ったら、その画面の中身を動かして見せる
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    e.target.classList.add('on'); cur.textContent = String(scrs.indexOf(e.target) + 1).padStart(2, '0');
-  }), { threshold: .3 });
-  scrs.forEach(s => io.observe(s));
-
-  // IRONOTE のグラフは、カードが見えたとき（横にスワイプしたとき）に伸びる
-  $('kg').textContent = '60.0';
-  const io2 = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return; io2.disconnect(); $('iron').classList.add('go');
-    const el = $('kg'), t0 = performance.now();
-    const step = t => { const k = still ? 1 : Math.min(1, (t - t0) / 1400); el.textContent = (60 + 22.5 * (1 - Math.pow(1 - k, 3))).toFixed(1); if (k < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
-  }), { threshold: .7 });
-  io2.observe($('iron'));
-
-  // いま見えているアプリを、下の印で示す
-  const apps = $('apps'), dots = [...document.querySelectorAll('#pager i')];
-  apps.addEventListener('scroll', () => {
-    const i = Math.round(apps.scrollLeft / (apps.scrollWidth - apps.clientWidth || 1) * (dots.length - 1));
-    dots.forEach((d, k) => d.classList.toggle('on', k === i));
-  }, { passive: true });
-
-  // 読み進めた分だけ、右の矢印が下りる。1画面目のマークもゆっくり動く
-  let wait = false;
-  function onScroll() {
-    if (wait) return; wait = true;
-    requestAnimationFrame(() => {
-      const max = document.documentElement.scrollHeight - innerHeight;
-      rail.style.setProperty('--p', max > 0 ? Math.min(1, scrollY / max) : 0);
-      if (!still) scrs[0].style.setProperty('--s', Math.min(1, scrollY / innerHeight));
-      wait = false;
-    });
+  function cutTxt(c) {
+    var h = Math.floor(c / 60), m = c % 60;
+    if (ja) return (h ? h + '時間' : '') + (m ? m + '分' : '');
+    return (h ? h + ' h' : '') + (h && m ? ' ' : '') + (m ? m + ' min' : '');
   }
-  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  function clock12(H, M) { var h = H % 12; if (!ja && h === 0) h = 12; return h + ':' + (M < 10 ? '0' : '') + M; }
+  function ampm(H) { return (H % 24) < 12 ? L.am : L.pm; }
 
-  // Anti-Dopa の待機画面の体験（ボタン → 5秒待つ → 開くかどうかを聞く）
-  const box = $('try');
-  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
-  function start() {
-    box.innerHTML = '<div class="ring breath"><svg viewBox="0 0 120 120"><circle class="tr" cx="60" cy="60" r="52"/><circle class="pg" cx="60" cy="60" r="52"/></svg><div class="n">5</div></div>';
-    box.append(el('div', 'msg', T.breathe));
-    const pg = box.querySelector('.pg'), n = box.querySelector('.n'), t0 = performance.now();
-    const step = t => {
-      const k = Math.min(1, (t - t0) / 5000);
-      pg.style.strokeDashoffset = 327 * k; n.textContent = Math.max(1, Math.ceil(5 - k * 5));
-      if (k < 1) requestAnimationFrame(step); else ask();
-    };
-    requestAnimationFrame(step);
-  }
-  function ask() {
-    const row = el('div'); row.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap;justify-content:center';
-    const no = el('button', 'btn', T.no), yes = el('button', 'btn ghost', T.yes);
-    no.type = yes.type = 'button'; no.onclick = () => done(T.stopped); yes.onclick = () => done(T.opened);
-    row.append(no, yes); box.replaceChildren(el('div', 'msg', T.ask), row);
-  }
-  function done(text) {
-    const again = el('button', 'btn ghost', T.again); again.type = 'button'; again.onclick = start;
-    box.replaceChildren(el('div', 'msg', text), again);
-  }
-  $('open').onclick = start;
-
-  // スマホ時間：1年365日の点
-  const mc = $('mini'), mx = mc.getContext('2d');
-  function mini() {
-    const r = mc.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1);
-    mc.width = r.width * d; mc.height = r.height * d; mx.setTransform(d, 0, 0, d, 0, 0);
-    const h = +$('h').value, days = h * 365 / 24, cols = 37, rows = 10, gx = r.width / cols, gy = r.height / rows, rad = Math.min(gx, gy) * .32;
-    for (let i = 0; i < 365; i++) {
-      mx.fillStyle = i < Math.round(days) ? '#D9B45A' : '#3A3B3F';
-      mx.beginPath(); mx.arc((i % cols + .5) * gx, (Math.floor(i / cols) + .5) * gy, rad, 0, 6.3); mx.fill();
+  document.querySelectorAll('[data-calc="day"]').forEach(function (root) {
+    var age = q(root, '#k-age'), hr = q(root, '#k-h'), life = q(root, '#k-life'), C = 2 * Math.PI * 160;
+    function up() {
+      var lf = +life.value; age.max = lf - 1; if (+age.value > lf - 1) age.value = lf - 1;
+      var a = +age.value, h = +hr.value, frac = a / lf;
+      var Lp = C * frac, Lph = (C - Lp) * h / 24, th = frac * 2 * Math.PI - Math.PI / 2;
+      var restMin = Math.round(1440 * (1 - frac)), phoneMin = Math.round(restMin * h / 24);
+      var now = hm(1440 - restMin), end = hm(1440 - phoneMin);
+      setAll(root, 'data-k', 'age', a); setAll(root, 'data-k', 'hTxt', h.toFixed(1)); setAll(root, 'data-k', 'life', lf);
+      setAll(root, 'data-k', 'q1', Math.round(lf / 4)); setAll(root, 'data-k', 'q2', Math.round(lf / 2)); setAll(root, 'data-k', 'q3', Math.round(lf * 3 / 4));
+      var nowH = now.H % 24, endH = end.H % 24;
+      q(root, '[data-k="clock"]').innerHTML = ja ? '<small>' + ampm(nowH) + '</small>' + clock12(nowH, now.M) : clock12(nowH, now.M) + '<small>' + ampm(nowH) + '</small>';
+      setAll(root, 'data-k', 'end', ja ? ampm(endH) + (endH % 12) + '時' + (end.M < 10 ? '0' : '') + end.M + '分' : clock12(endH, end.M) + ' ' + ampm(endH));
+      setAll(root, 'data-k', 'rest', dur(hm(restMin))); setAll(root, 'data-k', 'phone', dur(hm(phoneMin)));
+      setAll(root, 'data-k', 'years', ((lf - a) * h / 24).toFixed(1));
+      q(root, '[data-k-el="phone"]').setAttribute('stroke-dasharray', '0 ' + (C - Lph).toFixed(2) + ' ' + Lph.toFixed(2) + ' 0');
+      q(root, '[data-k-el="past"]').setAttribute('stroke-dasharray', Lp.toFixed(2) + ' ' + C.toFixed(2));
+      var hand = q(root, '[data-k-el="hand"]'), dot = q(root, '[data-k-el="dot"]'), lab = q(root, '[data-k-el="nowLabel"]');
+      hand.setAttribute('x1', (200 + 128 * Math.cos(th)).toFixed(1)); hand.setAttribute('y1', (200 + 128 * Math.sin(th)).toFixed(1));
+      hand.setAttribute('x2', (200 + 196 * Math.cos(th)).toFixed(1)); hand.setAttribute('y2', (200 + 196 * Math.sin(th)).toFixed(1));
+      dot.setAttribute('cx', (200 + 196 * Math.cos(th)).toFixed(1)); dot.setAttribute('cy', (200 + 196 * Math.sin(th)).toFixed(1));
+      lab.setAttribute('x', (200 + 228 * Math.cos(th)).toFixed(1)); lab.setAttribute('y', (200 + 228 * Math.sin(th) + 5).toFixed(1));
     }
-    $('hrs').textContent = h.toFixed(1); $('year').textContent = days.toFixed(1);
-  }
-  $('h').addEventListener('input', mini); addEventListener('resize', mini); mini();
+    [age, hr].forEach(function (e) { e.addEventListener('input', up); }); life.addEventListener('change', up); up();
+  });
+
+  document.querySelectorAll('[data-calc="back"]').forEach(function (root) {
+    var age = q(root, '#g-age'), hr = q(root, '#g-h'), cut = q(root, '#g-cut'), life = q(root, '#g-life');
+    function up() {
+      var lf = +life.value; age.max = lf - 1; if (+age.value > lf - 1) age.value = lf - 1;
+      var h = +hr.value, cm = Math.min(Math.round(h * 60), 180); cut.max = cm; if (+cut.value > cm) cut.value = cm;
+      var a = +age.value, c = +cut.value, r = c / 60, yrs = lf - a;
+      setAll(root, 'data-g', 'age', a); setAll(root, 'data-g', 'hTxt', h.toFixed(1)); setAll(root, 'data-g', 'life', lf); setAll(root, 'data-g', 'cut', cutTxt(c));
+      setAll(root, 'data-g', 'now', (yrs * h / 24).toFixed(1)); setAll(root, 'data-g', 'after', (yrs * (h - r) / 24).toFixed(1)); setAll(root, 'data-g', 'back', (yrs * r / 24).toFixed(1));
+      setAll(root, 'data-g', 'perYear', comma(Math.round(r * 365))); setAll(root, 'data-g', 'perYearDays', Math.round(r * 365 / 24));
+      setAll(root, 'data-g', 'tenDays', comma(Math.round(r * 3650 / 24))); setAll(root, 'data-g', 'tenMonths', Math.round(r * 3650 / 24 / 30.4));
+      setAll(root, 'data-g', 'allDays', comma(Math.round(r * 365 * yrs / 24)));
+      q(root, '[data-g-el="after"]').style.width = ((h - r) / h * 100).toFixed(2) + '%';
+      q(root, '[data-g-el="back"]').style.width = (r / h * 100).toFixed(2) + '%';
+    }
+    [age, hr, cut].forEach(function (e) { e.addEventListener('input', up); }); life.addEventListener('change', up); up();
+  });
+})();
+</script>
+<script>
+(function () {
+  var b = document.getElementById('copy');
+  b.addEventListener('click', function () {
+    if (!navigator.clipboard) return;
+    navigator.clipboard.writeText('forwardplace.support@gmail.com').then(function () { b.textContent = 'コピーしました'; setTimeout(function () { b.textContent = 'コピー'; }, 2000); }, function () {});
+  });
+})();
 </script>
 </body>
 </html>
