@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Announcements | Anti-Dopa | Forward Place</title>
-<meta name="description" content="Announcements from Anti-Dopa.">
+<meta name="description" content="All announcements from Anti-Dopa.">
 <link rel="alternate" hreflang="ja" href="https://forwardplace.jp/anti-dopa-news.html">
 <link rel="alternate" hreflang="en" href="https://forwardplace.jp/anti-dopa-news-en.html">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -23,47 +23,58 @@ html[lang="en"] .a-root{font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 .a-logo img{height:44px;width:auto;display:block}
 .a-nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:500}
 .a-nav a{text-decoration:none;color:#1D201F}
-.a-nav a[aria-current="page"]{font-weight:700;box-shadow:inset 0 -2px 0 #1D201F}
+.a-nav a.on{font-weight:700;box-shadow:inset 0 -2px 0 #1D201F}
 .a-lang{border:1px solid #B9C6BD;border-radius:999px;padding:6px 14px;white-space:nowrap}
 main{flex:1}
 .n-wrap{max-width:760px;margin:0 auto;padding:72px 40px 96px}
 .n-kicker{font-size:13px;font-weight:600;letter-spacing:.2em;color:#4D5650;margin:0 0 14px}
 h1{font-size:clamp(28px,3vw,40px);font-weight:800;line-height:1.35;margin:0 0 20px}
-.n-lead{font-size:15px;color:#3E4641;margin:0 0 40px}
-.n-post{background:#EEF3EF;border-radius:18px;padding:28px 32px;margin:0 0 20px}
-.n-date{font-size:13px;color:#4D5650;margin:0 0 6px}
-.n-post h2{font-size:20px;font-weight:800;line-height:1.5;margin:0 0 12px}
-.n-post p{font-size:15px;margin:0 0 12px}
-.n-post p:last-child{margin-bottom:0}
-.n-more{font-weight:700}
+.n-lead{font-size:15px;color:#3E4641;margin:0 0 36px}
+.n-list{list-style:none;margin:0;padding:0;border-top:1px solid #D5DED7}
+.n-list li{border-bottom:1px solid #D5DED7}
+.n-row{display:flex;align-items:center;gap:24px;padding:20px 0;text-decoration:none;color:#1D201F}
+.n-row:hover .t{text-decoration:underline}
+.n-row .d{flex:none;width:9.5em;font-size:14px;color:#4D5650}
+.n-row .t{flex:1;font-size:16px;font-weight:700;line-height:1.6}
+.n-row .dot{display:none;width:8px;height:8px;border-radius:50%;background:#157A50;margin-right:8px;vertical-align:.15em}
+.n-row.new .dot{display:inline-block}
+.n-row .end{font-size:13px;font-weight:500;color:#6B736E;margin-left:10px;white-space:nowrap}
+.n-row .g{flex:none;font-size:20px;color:#4D5650}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.n-empty{color:#4D5650;font-size:15px;padding:20px 0;margin:0}
+.n-back{display:inline-block;font-size:14px;font-weight:500;text-decoration:none;margin:0 0 28px}
+.n-date{font-size:14px;color:#4D5650;margin:-8px 0 28px}
+.n-body p{font-size:16px;margin:0 0 16px}
+.n-btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:6px 26px;border-radius:14px;background:#1D201F;color:#fff !important;text-decoration:none;font-weight:700;font-size:15px;margin-top:8px}
+.n-btn:hover{background:#000}
 .a-ft{border-top:1px solid #D5DED7}
 .a-ft-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;min-height:96px;padding-top:24px;padding-bottom:24px;font-size:13px;color:#4D5650}
 .a-ft nav{display:flex;flex-wrap:wrap;gap:8px 24px}
 .a-ft nav a{color:#1D201F}
 @media (max-width:760px){
 .a-wrap{padding:0 20px}
-.a-hd-in{height:68px}
+.a-hd-in{height:auto;min-height:68px;flex-wrap:wrap;row-gap:0;padding-top:6px;padding-bottom:6px}
 .a-logo img{height:36px}
 .a-nav{gap:16px;font-size:13px}
 .n-wrap{padding:48px 20px 72px}
-.n-post{padding:22px 20px}
+.n-row{flex-wrap:wrap;gap:2px 12px;padding:16px 0}
+.n-btn{display:flex;width:100%}
+.n-row .d{width:auto;flex-basis:100%;font-size:13px}
+.n-row .t{font-size:15px}
 }
-@media (max-width:760px){.a-hd-in{height:auto;min-height:68px;flex-wrap:wrap;row-gap:0;padding-top:6px;padding-bottom:6px}}
 </style>
 </head>
 <body>
 <div class="a-root">
-<header class="a-hd"><div class="a-wrap a-hd-in"><a class="a-logo" href="/index-en.html"><img src="/fp-logo-wide.png" alt="Forward Place" width="176" height="88"></a><nav class="a-nav" aria-label="Site"><a href="/anti-dopa-en.html">Anti-Dopa</a><a href="/anti-dopa-news-en.html" aria-current="page">Announcements</a><a class="a-lang" href="/anti-dopa-news.html" lang="ja" hreflang="ja">日本語</a></nav></div></header>
+<header class="a-hd"><div class="a-wrap a-hd-in"><a class="a-logo" href="/index-en.html"><img src="/fp-logo-wide.png" alt="Forward Place" width="176" height="88"></a><nav class="a-nav" aria-label="Site"><a href="/anti-dopa-en.html">Anti-Dopa</a><a class="on" href="/anti-dopa-news-en.html" aria-current="page">Announcements</a><a class="a-lang" href="/anti-dopa-news.html" lang="ja" hreflang="ja">日本語</a></nav></div></header>
 <main><div class="n-wrap">
   <p class="n-kicker">NEWS</p>
   <h1>Anti-Dopa Announcements</h1>
-  <p class="n-lead">Thanks for using Anti-Dopa.<br>This is where we post announcements about the app. The newest posts are at the top.</p>
-  <article class="n-post">
-    <p class="n-date">December 29, 2026</p>
-    <h2>Holiday coupon code</h2>
-    <p>We're offering a coupon code for the holidays.<br>With it, you can try the Premium plan for 30 days.</p>
-    <p><a class="n-more" href="/anti-dopa-code-en.html">Get the code and see the conditions and how to use it</a>.</p>
-  </article>
+  <p class="n-lead">Announcements from Anti-Dopa.</p>
+  <ul class="n-list">
+    <li><a class="n-row" data-date="2026-12-29" href="/anti-dopa-news-coupon-2027-en.html"><span class="d">December 29, 2026</span><span class="t"><span class="dot" aria-hidden="true"></span><span class="vh nl" hidden>New </span>Holiday coupon code</span><span class="g" aria-hidden="true">›</span></a></li>
+  </ul>
+  <script>(function(){var now=Date.now();document.querySelectorAll('.n-row[data-date]').forEach(function(a){var d=a.getAttribute('data-date');if(!d)return;var t=Date.parse(d+'T00:00:00+09:00');if(now-t>=0&&now-t<7*864e5){a.classList.add('new');var s=a.querySelector('.nl');if(s)s.hidden=false;}});})();</script>
 </div></main>
 <footer class="a-ft"><div class="a-wrap a-ft-in"><nav aria-label="Legal"><a href="/anti-dopa-privacy-en.html">Privacy Policy</a><a href="/anti-dopa-terms-en.html">Terms of Use</a></nav><span>© Forward Place</span></div></footer>
 </div>
