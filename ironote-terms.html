@@ -11,45 +11,74 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-  body{
-    margin:0;
-    padding:32px 20px 56px;
-    background:#111214;
-    color:#DAD7CF;
-    font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;
-    font-size:16px;
-    line-height:1.9;
-  }
-  .page{ max-width:720px; margin:0 auto; }
-  .site{ font-size:14px; margin-bottom:36px; display:flex; justify-content:space-between; align-items:center; }
-  h1{ font-size:24px; line-height:1.5; margin:0 0 12px; }
-  h2{ font-size:18px; line-height:1.6; margin:36px 0 10px; }
-  p{ margin:0 0 14px; }
-  ul{ margin:0 0 14px; padding-left:1.5em; }
-  li{ margin-bottom:10px; }
-  .meta{ font-size:14px; color:#9A978F; }
-  :root{ color-scheme:dark; }
-  a{ color:#D9B45A; }
-  a:hover{ color:#F0CF7A; }
-  h1, h2, strong, th{ color:#F2F0EA; }
-  footer{
-    margin-top:48px;
-    padding-top:16px;
-    font-size:13px;
-    color:#9A978F;
-  }
-  footer a{ margin-right:18px; }
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1D201F;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
 
-  /* ロゴ M6-b（トップと同じ） */
-  .logo { display: flex; align-items: center; gap: 10px; color: #F2F0EA; text-decoration: none; font-family: 'IBM Plex Sans Condensed', 'DIN Condensed', 'Arial Narrow', sans-serif; font-size: 17px; line-height: 1.1; letter-spacing: .14em; }
-  .logo:hover { color: #F2F0EA; }
-  .logo svg { width: 32px; height: 32px; flex: none; }
+/* 上のバー（お知らせページと同じ形） */
+.a-hd{background:#fff;border-bottom:1px solid #E1E8E3}
+.a-hd-in{max-width:1200px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;gap:16px;height:84px}
+.a-logo{display:block;flex:none}
+.a-logo img{height:44px;width:auto;display:block}
+.a-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px 28px;font-size:14px;font-weight:500;line-height:1.4}
+.a-nav a{color:#1D201F;text-decoration:none;padding:8px 0}
+.a-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.a-nav a.a-lang{border:1px solid #B9C6BD;border-radius:999px;padding:6px 14px;white-space:nowrap}
+.a-nav a.a-lang:hover{border-color:#1D201F;text-decoration:none}
+
+/* 本文 */
+.page{max-width:760px;margin:0 auto;padding:64px 40px 80px}
+h1{font-size:clamp(26px,3vw,40px);font-weight:800;line-height:1.4;margin:0 0 14px;text-wrap:balance}
+h1:lang(ja){word-break:auto-phrase}
+h2{font-size:20px;font-weight:700;line-height:1.6;margin:48px 0 12px}
+h1,h2,strong,th{color:#1D201F}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 14px;padding-left:1.5em}
+li{margin-bottom:10px}
+li::marker{color:#4D5650}
+.meta{font-size:14px;color:#4D5650;margin-bottom:32px}
+.note{display:inline-block;font-size:14px;line-height:1.7;color:#4D5650;margin-top:4px}
+a{color:#1D201F;text-decoration:underline;text-underline-offset:3px}
+a:hover{color:#000;text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid #1D201F;outline-offset:3px;border-radius:4px}
+a[href^="mailto:"]{word-break:break-all}
+
+/* クーポンコード（広告の橙の券と同じ色） */
+.code{margin:32px 0;padding:20px 24px 18px;background:#FFB04D;border-radius:18px;color:#1E1405}
+.code .label{font-size:13px;font-weight:700;letter-spacing:.12em;color:#4A3210;margin:0 0 2px}
+.code .value{font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:clamp(20px,7.4vw,32px);font-weight:800;letter-spacing:.04em;line-height:1.3;color:#1E1405;margin:0 0 8px;white-space:nowrap;user-select:all}
+.code .hint{font-size:14px;line-height:1.7;color:#3D2A0C;margin:0}
+
+/* 表（特商法） */
+table{width:100%;border-collapse:collapse;margin:24px 0}
+tr{border-top:1px solid #D5DED7;border-bottom:1px solid #D5DED7}
+th,td{text-align:left;vertical-align:top;padding:16px 14px}
+th{width:11em;font-weight:700;background:#F3F7F4}
+
+/* 下のリンク */
+footer{margin-top:56px;padding-top:12px;border-top:1px solid #D5DED7;font-size:13px;color:#4D5650;display:flex;flex-wrap:wrap;column-gap:24px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+
+@media (max-width:760px){
+.a-hd-in{padding:8px 20px;height:auto;min-height:68px;flex-wrap:wrap}
+.a-logo img{height:36px}
+.a-nav{gap:4px 16px;font-size:13px}
+.page{padding:40px 20px 64px}
+}
+@media (max-width:560px){
+th,td{display:block;width:auto;background:none}
+th{font-size:14px;color:#4D5650;padding:16px 0 2px}
+td{padding:0 0 16px}
+.code{padding:18px 18px 16px}
+}
+@media (max-width:340px){
+h1 span[style]{white-space:normal !important}
+}
 </style>
 </head>
 <body>
+<header class="a-hd"><div class="a-hd-in"><a class="a-logo" href="/"><img src="/fp-logo-wide.png" alt="Forward Place" width="176" height="88"></a><nav class="a-nav" aria-label="サイト内のリンク"><a href="/ironote.html">IRONOTE</a><a class="a-lang" href="/ironote-terms-en.html" lang="en" hreflang="en">English</a></nav></div></header>
 <div class="page">
-
-  <div class="site"><a class="logo" href="/" aria-label="Forward Place"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#F2F0EA" d="M6 15H22V20H11V37H28V26H33V42H6Z"/><path fill="#D9B45A" d="M16 28.5L30 14.5H24V8H40V24H33.5V18L19.5 32Z"/></svg><span aria-hidden="true">FORWARD<br>PLACE</span></a><a href="/ironote-terms-en.html" lang="en" hreflang="en">English</a></div>
 
 
   <h1>IRONOTE 利用規約</h1>
